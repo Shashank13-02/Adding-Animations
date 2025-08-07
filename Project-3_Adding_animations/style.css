@@ -1,0 +1,56 @@
+*{
+    margin: 0%;
+    padding:0%;
+}
+body{
+    overflow: hidden;
+}
+.sky{
+    width: 100vw;
+    height:100vh;
+    background: linear-gradient(to bottom, #87CEEB, #B0E0E6);
+    position: relative;
+    animation: skyAnimation 10s linear infinite alternate;
+
+}
+.sun{
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, #FFD700, #FFA500);
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    animation: sunAnimation 10s linear infinite alternate;
+    transform: translateX(-50%);
+}
+@keyframes sunAnimation {
+    0% {
+        top: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    50% {
+        top: 200px;
+        left: 70%;
+        transform: translateX(-70%);
+    }
+    100% {
+        top: 20px;
+        left: 30%;
+        transform: translateX(-30%);
+    }
+    
+}
+@keyframes skyAnimation {
+    0% {
+        background: linear-gradient(to bottom, #336e86, #B0E0E6);
+    }
+    50% {
+        background: linear-gradient(to bottom, #B0E0E6, #7b6aec);
+    }
+    100% {
+        background: linear-gradient(to bottom, #0519d6, #87CEEB);
+    }
+    
+}
